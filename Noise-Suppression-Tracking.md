@@ -11,7 +11,7 @@
 
 - ❓Microsoft.AAD/domainServices
 
-  - ❓2017-01-01,
+  - ❓2017-01-01
   - ❓2017-06-01
 
 - ❓Microsoft.AlertsManagement/actionRules
@@ -20,15 +20,15 @@
 
 - ❓Microsoft.AnalysisServices/servers
 
-  - ❓2016-05-16,
+  - ❓2016-05-16
   - ❓2017-08-01
 
 - ❓Microsoft.ApiManagement/service
 
-  - ❓2016-07-07,
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2016-07-07
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/api-version-sets
@@ -41,84 +41,84 @@
 
 - ❓Microsoft.ApiManagement/service/apis
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/diagnostics
 
-  - ❓2018-06-01-preview,
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/operations
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/operations/policies
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/operations/tags
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/policies
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/releases
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/schemas
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/tagDescriptions
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/apis/tags
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/authorizationServers
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/backends
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/caches
@@ -127,154 +127,154 @@
 
 - ❓Microsoft.ApiManagement/service/certificates
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/diagnostics
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/diagnostics/loggers
 
-  - ❓2017-03-01,
+  - ❓2017-03-01
   - ❓2018-01-01
 
 - ❓Microsoft.ApiManagement/service/groups
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/groups/users
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/identityProviders
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/loggers
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/notifications
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/notifications/recipientEmails
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/notifications/recipientUsers
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/openidConnectProviders
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/policies
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/products
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/products/apis
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/products/groups
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/products/policies
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/products/tags
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/properties
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/subscriptions
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/tags
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/templates
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.ApiManagement/service/users
 
-  - ❓2017-03-01,
-  - ❓2018-01-01,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01
+  - ❓2018-01-01
+  - ❓2018-06-01-preview
   - ❓2019-01-01
 
 - ❓Microsoft.AppConfiguration/configurationStores
@@ -303,20 +303,20 @@
 
 - ❓Microsoft.Authorization/locks
 
-  - ❓2015-01-01,
+  - ❓2015-01-01
   - ❓2016-09-01
 
 - ❓Microsoft.Authorization/policyAssignments
 
-  - ❓2018-03-01,
-  - ❓2018-05-01,
-  - ❓2019-01-01,
-  - ❓2019-06-01,
+  - ❓2018-03-01
+  - ❓2018-05-01
+  - ❓2019-01-01
+  - ❓2019-06-01
   - ❓2019-09-01
 
 - ❓Microsoft.Authorization/roleAssignments
 
-  - ❓2014-10-01-preview,
+  - ❓2014-10-01-preview
   - ❓2017-09-01
 
 - ❓Microsoft.Authorization/roleDefinitions
@@ -333,7 +333,7 @@
 
 - ❓Microsoft.Automation/automationAccounts/compilationjobs
 
-  - ❓2015-10-31,
+  - ❓2015-10-31
   - ❓2018-01-15
 
 - ❓Microsoft.Automation/automationAccounts/configurations
@@ -358,7 +358,7 @@
 
 - ❓Microsoft.Automation/automationAccounts/jobs
 
-  - ❓2015-10-31,
+  - ❓2015-10-31
   - ❓2017-05-15-preview
 
 - ❓Microsoft.Automation/automationAccounts/modules
@@ -367,7 +367,7 @@
 
 - ❓Microsoft.Automation/automationAccounts/nodeConfigurations
 
-  - ❓2015-10-31,
+  - ❓2015-10-31
   - ❓2018-01-15
 
 - ❓Microsoft.Automation/automationAccounts/python2Packages
@@ -376,7 +376,7 @@
 
 - ❓Microsoft.Automation/automationAccounts/runbooks
 
-  - ❓2015-10-31,
+  - ❓2015-10-31
   - ❓2018-06-30
 
 - ❓Microsoft.Automation/automationAccounts/schedules
@@ -429,61 +429,61 @@
 
 - ❓Microsoft.Batch/batchAccounts
 
-  - ❓2015-12-01,
-  - ❓2017-01-01,
-  - ❓2017-05-01,
-  - ❓2017-09-01,
-  - ❓2018-12-01,
-  - ❓2019-04-01,
+  - ❓2015-12-01
+  - ❓2017-01-01
+  - ❓2017-05-01
+  - ❓2017-09-01
+  - ❓2018-12-01
+  - ❓2019-04-01
   - ❓2019-08-01
 
 - ❓Microsoft.Batch/batchAccounts/applications
 
-  - ❓2015-12-01,
-  - ❓2017-01-01,
-  - ❓2017-05-01,
-  - ❓2017-09-01,
-  - ❓2018-12-01,
-  - ❓2019-04-01,
+  - ❓2015-12-01
+  - ❓2017-01-01
+  - ❓2017-05-01
+  - ❓2017-09-01
+  - ❓2018-12-01
+  - ❓2019-04-01
   - ❓2019-08-01
 
 - ❓Microsoft.Batch/batchAccounts/applications/versions
 
-  - ❓2015-12-01,
-  - ❓2017-01-01,
-  - ❓2017-05-01,
-  - ❓2017-09-01,
-  - ❓2018-12-01,
-  - ❓2019-04-01,
+  - ❓2015-12-01
+  - ❓2017-01-01
+  - ❓2017-05-01
+  - ❓2017-09-01
+  - ❓2018-12-01
+  - ❓2019-04-01
   - ❓2019-08-01
 
 - ❓Microsoft.Batch/batchAccounts/certificates
 
-  - ❓2017-09-01,
-  - ❓2018-12-01,
-  - ❓2019-04-01,
+  - ❓2017-09-01
+  - ❓2018-12-01
+  - ❓2019-04-01
   - ❓2019-08-01
 
 - ❓Microsoft.Batch/batchAccounts/pools
 
-  - ❓2017-09-01,
-  - ❓2018-12-01,
-  - ❓2019-04-01,
+  - ❓2017-09-01
+  - ❓2018-12-01
+  - ❓2019-04-01
   - ❓2019-08-01
 
 - ❓Microsoft.BatchAI/clusters
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-03-01
 
 - ❓Microsoft.BatchAI/fileServers
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-03-01
 
 - ❓Microsoft.BatchAI/jobs
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-03-01
 
 - ❓Microsoft.BatchAI/workspaces
@@ -516,17 +516,17 @@
 
 - ❓Microsoft.BotService/botServices
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2018-07-12
 
 - ❓Microsoft.BotService/botServices/Connections
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2018-07-12
 
 - ❓Microsoft.BotService/botServices/channels
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2018-07-12
 
 - ❓Microsoft.BotService/enterpriseChannels
@@ -535,54 +535,54 @@
 
 - ❓Microsoft.Cache/Redis
 
-  - ❓2015-08-01,
-  - ❓2016-04-01,
-  - ❓2017-02-01,
-  - ❓2017-10-01,
-  - ❓2018-03-01,
+  - ❓2015-08-01
+  - ❓2016-04-01
+  - ❓2017-02-01
+  - ❓2017-10-01
+  - ❓2018-03-01
   - ❓2019-07-01-preview
 
 - ❓Microsoft.Cache/Redis/firewallRules
 
-  - ❓2016-04-01,
-  - ❓2017-02-01,
-  - ❓2017-10-01,
-  - ❓2018-03-01,
+  - ❓2016-04-01
+  - ❓2017-02-01
+  - ❓2017-10-01
+  - ❓2018-03-01
   - ❓2019-07-01-preview
 
 - ❓Microsoft.Cache/Redis/linkedServers
 
-  - ❓2017-02-01,
-  - ❓2017-10-01,
-  - ❓2018-03-01,
+  - ❓2017-02-01
+  - ❓2017-10-01
+  - ❓2018-03-01
   - ❓2019-07-01-preview
 
 - ❓Microsoft.Cache/Redis/patchSchedules
 
-  - ❓2016-04-01,
-  - ❓2017-02-01,
-  - ❓2017-10-01,
-  - ❓2018-03-01,
+  - ❓2016-04-01
+  - ❓2017-02-01
+  - ❓2017-10-01
+  - ❓2018-03-01
   - ❓2019-07-01-preview
 
 - ❓Microsoft.Cdn/profiles
 
-  - ❓2015-06-01,
+  - ❓2015-06-01
   - ❓2016-04-02
 
 - ❓Microsoft.Cdn/profiles/endpoints
 
-  - ❓2015-06-01,
+  - ❓2015-06-01
   - ❓2016-04-02
 
 - ❓Microsoft.Cdn/profiles/endpoints/customDomains
 
-  - ❓2015-06-01,
+  - ❓2015-06-01
   - ❓2016-04-02
 
 - ❓Microsoft.Cdn/profiles/endpoints/origins
 
-  - ❓2015-06-01,
+  - ❓2015-06-01
   - ❓2016-04-02
 
 - ❓Microsoft.CertificateRegistration/certificateOrders
@@ -595,19 +595,19 @@
 
 - ❓Microsoft.CognitiveServices/accounts
 
-  - ❓2016-02-01-preview,
+  - ❓2016-02-01-preview
   - ❓2017-04-18
 
 - ❓Microsoft.Compute/availabilitySets
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-04-30-preview,
-  - ❓2017-03-30,
-  - ❓2017-12-01,
-  - ❓2018-06-01,
-  - ❓2018-10-01,
-  - ❓2019-03-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-04-30-preview
+  - ❓2017-03-30
+  - ❓2017-12-01
+  - ❓2018-06-01
+  - ❓2018-10-01
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/diskEncryptionSets
@@ -616,78 +616,78 @@
 
 - ❓Microsoft.Compute/disks
 
-  - ❓2016-04-30-preview,
-  - ❓2017-03-30,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
+  - ❓2016-04-30-preview
+  - ❓2017-03-30
+  - ❓2018-04-01
+  - ❓2018-06-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/galleries
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2019-03-01
 
 - ❓Microsoft.Compute/galleries/images
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2019-03-01
 
 - ❓Microsoft.Compute/galleries/images/versions
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2019-03-01
 
 - ❓Microsoft.Compute/hostGroups
 
-  - ❓2019-03-01,
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/hostGroups/hosts
 
-  - ❓2019-03-01,
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/images
 
-  - ❓2016-04-30-preview,
-  - ❓2017-03-30,
-  - ❓2017-12-01,
-  - ❓2018-06-01,
-  - ❓2018-10-01,
-  - ❓2019-03-01,
+  - ❓2016-04-30-preview
+  - ❓2017-03-30
+  - ❓2017-12-01
+  - ❓2018-06-01
+  - ❓2018-10-01
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/proximityPlacementGroups
 
-  - ❓2019-03-01,
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/snapshots
 
-  - ❓2016-04-30-preview,
-  - ❓2017-03-30,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
+  - ❓2016-04-30-preview
+  - ❓2017-03-30
+  - ❓2018-04-01
+  - ❓2018-06-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/virtualMachineScaleSets
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-04-30-preview,
-  - ❓2017-03-30,
-  - ❓2017-12-01,
-  - ❓2018-06-01,
-  - ❓2018-10-01,
-  - ❓2019-03-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-04-30-preview
+  - ❓2017-03-30
+  - ❓2017-12-01
+  - ❓2018-06-01
+  - ❓2018-10-01
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/virtualMachineScaleSets/extensions
 
-  - ❓2017-12-01,
-  - ❓2018-06-01,
-  - ❓2018-10-01,
-  - ❓2019-03-01,
+  - ❓2017-12-01
+  - ❓2018-06-01
+  - ❓2018-10-01
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/virtualMachineScaleSets/virtualMachines/extensions
@@ -696,32 +696,32 @@
 
 - ❓Microsoft.Compute/virtualMachineScaleSets/virtualmachines
 
-  - ❓2019-03-01,
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/virtualMachines
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-04-30-preview,
-  - ❓2017-03-30,
-  - ❓2017-12-01,
-  - ❓2018-06-01,
-  - ❓2018-10-01,
-  - ❓2019-03-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-04-30-preview
+  - ❓2017-03-30
+  - ❓2017-12-01
+  - ❓2018-06-01
+  - ❓2018-10-01
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Compute/virtualMachines/extensions
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2016-04-30-preview,
-  - ❓2017-03-30,
-  - ❓2017-12-01,
-  - ❓2018-06-01,
-  - ❓2018-10-01,
-  - ❓2019-03-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2016-04-30-preview
+  - ❓2017-03-30
+  - ❓2017-12-01
+  - ❓2018-06-01
+  - ❓2018-10-01
+  - ❓2019-03-01
   - ❓2019-07-01
 
 - ❓Microsoft.Consumption/budgets
@@ -730,21 +730,21 @@
 
 - ❓Microsoft.ContainerInstance/containerGroups
 
-  - ❓2017-08-01-preview,
-  - ❓2017-10-01-preview,
-  - ❓2017-12-01-preview,
-  - ❓2018-02-01-preview,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-09-01,
+  - ❓2017-08-01-preview
+  - ❓2017-10-01-preview
+  - ❓2017-12-01-preview
+  - ❓2018-02-01-preview
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-09-01
   - ❓2018-10-01
 
 - ❓Microsoft.ContainerRegistry/registries
 
-  - ❓2016-06-27-preview,
-  - ❓2017-03-01,
-  - ❓2017-06-01-preview,
-  - ❓2017-10-01,
+  - ❓2016-06-27-preview
+  - ❓2017-03-01
+  - ❓2017-06-01-preview
+  - ❓2017-10-01
   - ❓2019-05-01
 
 - ❓Microsoft.ContainerRegistry/registries/buildTasks
@@ -757,8 +757,8 @@
 
 - ❓Microsoft.ContainerRegistry/registries/replications
 
-  - ❓2017-06-01-preview,
-  - ❓2017-10-01,
+  - ❓2017-06-01-preview
+  - ❓2017-10-01
   - ❓2019-05-01
 
 - ❓Microsoft.ContainerRegistry/registries/scopeMaps
@@ -771,8 +771,8 @@
 
 - ❓Microsoft.ContainerRegistry/registries/tasks
 
-  - ❓2018-09-01,
-  - ❓2019-04-01,
+  - ❓2018-09-01
+  - ❓2019-04-01
   - ❓2019-06-01-preview
 
 - ❓Microsoft.ContainerRegistry/registries/tokens
@@ -781,41 +781,41 @@
 
 - ❓Microsoft.ContainerRegistry/registries/webhooks
 
-  - ❓2017-06-01-preview,
-  - ❓2017-10-01,
+  - ❓2017-06-01-preview
+  - ❓2017-10-01
   - ❓2019-05-01
 
 - ❓Microsoft.ContainerService/containerServices
 
-  - ❓2016-03-30,
-  - ❓2016-09-30,
-  - ❓2017-01-31,
+  - ❓2016-03-30
+  - ❓2016-09-30
+  - ❓2017-01-31
   - ❓2017-07-01
 
 - ❓Microsoft.ContainerService/managedClusters
 
-  - ❓2017-08-31,
-  - ❓2018-03-31,
-  - ❓2018-08-01-preview,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-08-01,
-  - ❓2019-10-01,
+  - ❓2017-08-31
+  - ❓2018-03-31
+  - ❓2018-08-01-preview
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-08-01
+  - ❓2019-10-01
   - ❓2019-11-01
 
 - ❓Microsoft.ContainerService/managedClusters/agentPools
 
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-08-01,
-  - ❓2019-10-01,
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-08-01
+  - ❓2019-10-01
   - ❓2019-11-01
 
 - ❓Microsoft.ContainerService/openShiftManagedClusters
 
-  - ❓2018-09-30-preview,
+  - ❓2018-09-30-preview
   - ❓2019-04-30
 
 - ❓Microsoft.CustomProviders/resourceProviders
@@ -824,72 +824,72 @@
 
 - ❓Microsoft.DBforMariaDB/servers
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2018-06-01-preview
 
 - ❓Microsoft.DBforMariaDB/servers/configurations
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2018-06-01-preview
 
 - ❓Microsoft.DBforMariaDB/servers/databases
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2018-06-01-preview
 
 - ❓Microsoft.DBforMariaDB/servers/firewallRules
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2018-06-01-preview
 
 - ❓Microsoft.DBforMariaDB/servers/securityAlertPolicies
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2018-06-01-preview
 
 - ❓Microsoft.DBforMariaDB/servers/virtualNetworkRules
 
-  - ❓2018-06-01,
+  - ❓2018-06-01
   - ❓2018-06-01-preview
 
 - ❓Microsoft.DBforMySQL/servers
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforMySQL/servers/Administrators
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforMySQL/servers/configurations
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforMySQL/servers/databases
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforMySQL/servers/firewallRules
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforMySQL/servers/securityAlertPolicies
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforMySQL/servers/virtualNetworkRules
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforPostgreSQL/servers
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforPostgreSQL/servers/Administrators
@@ -898,68 +898,68 @@
 
 - ❓Microsoft.DBforPostgreSQL/servers/configurations
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforPostgreSQL/servers/databases
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforPostgreSQL/servers/firewallRules
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforPostgreSQL/servers/securityAlertPolicies
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DBforPostgreSQL/servers/virtualNetworkRules
 
-  - ❓2017-12-01,
+  - ❓2017-12-01
   - ❓2017-12-01-preview
 
 - ❓Microsoft.DataBox/jobs
 
-  - ❓2018-01-01,
+  - ❓2018-01-01
   - ❓2019-09-01
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices
 
-  - ❓2019-03-01,
-  - ❓2019-07-01,
+  - ❓2019-03-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices/bandwidthSchedules
 
-  - ❓2019-03-01,
-  - ❓2019-07-01,
+  - ❓2019-03-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices/orders
 
-  - ❓2019-03-01,
-  - ❓2019-07-01,
+  - ❓2019-03-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices/roles
 
-  - ❓2019-03-01,
-  - ❓2019-07-01,
+  - ❓2019-03-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices/shares
 
-  - ❓2019-03-01,
-  - ❓2019-07-01,
+  - ❓2019-03-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices/storageAccountCredentials
 
-  - ❓2019-03-01,
-  - ❓2019-07-01,
+  - ❓2019-03-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices/storageAccounts
@@ -972,14 +972,14 @@
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices/triggers
 
-  - ❓2019-03-01,
-  - ❓2019-07-01,
+  - ❓2019-03-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.DataBoxEdge/dataBoxEdgeDevices/users
 
-  - ❓2019-03-01,
-  - ❓2019-07-01,
+  - ❓2019-03-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.DataCatalog/catalogs
@@ -988,7 +988,7 @@
 
 - ❓Microsoft.DataFactory/factories
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.DataFactory/factories/dataflows
@@ -997,27 +997,27 @@
 
 - ❓Microsoft.DataFactory/factories/datasets
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.DataFactory/factories/integrationRuntimes
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.DataFactory/factories/linkedservices
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.DataFactory/factories/pipelines
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.DataFactory/factories/triggers
 
-  - ❓2017-09-01-preview,
+  - ❓2017-09-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.DataFactory/factories/triggers/rerunTriggers
@@ -1026,17 +1026,17 @@
 
 - ❓Microsoft.DataLakeAnalytics/accounts
 
-  - ❓2015-10-01-preview,
+  - ❓2015-10-01-preview
   - ❓2016-11-01
 
 - ❓Microsoft.DataLakeAnalytics/accounts/DataLakeStoreAccounts
 
-  - ❓2015-10-01-preview,
+  - ❓2015-10-01-preview
   - ❓2016-11-01
 
 - ❓Microsoft.DataLakeAnalytics/accounts/StorageAccounts
 
-  - ❓2015-10-01-preview,
+  - ❓2015-10-01-preview
   - ❓2016-11-01
 
 - ❓Microsoft.DataLakeAnalytics/accounts/computePolicies
@@ -1049,7 +1049,7 @@
 
 - ❓Microsoft.DataLakeStore/accounts
 
-  - ❓2015-10-01-preview,
+  - ❓2015-10-01-preview
   - ❓2016-11-01
 
 - ❓Microsoft.DataLakeStore/accounts/firewallrules
@@ -1062,52 +1062,52 @@
 
 - ❓Microsoft.DataMigration/services
 
-  - ❓2017-11-15-preview,
+  - ❓2017-11-15-preview
   - ❓2017-11-15-privatepreview
 
 - ❓Microsoft.DataMigration/services/projects
 
-  - ❓2017-11-15-preview,
+  - ❓2017-11-15-preview
   - ❓2017-11-15-privatepreview
 
 - ❓Microsoft.DataShare/accounts
 
-  - ❓2018-11-01-preview,
+  - ❓2018-11-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.DataShare/accounts/shareSubscriptions
 
-  - ❓2018-11-01-preview,
+  - ❓2018-11-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.DataShare/accounts/shareSubscriptions/dataSetMappings
 
-  - ❓2018-11-01-preview,
+  - ❓2018-11-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.DataShare/accounts/shareSubscriptions/triggers
 
-  - ❓2018-11-01-preview,
+  - ❓2018-11-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.DataShare/accounts/shares
 
-  - ❓2018-11-01-preview,
+  - ❓2018-11-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.DataShare/accounts/shares/dataSets
 
-  - ❓2018-11-01-preview,
+  - ❓2018-11-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.DataShare/accounts/shares/invitations
 
-  - ❓2018-11-01-preview,
+  - ❓2018-11-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.DataShare/accounts/shares/synchronizationSettings
 
-  - ❓2018-11-01-preview,
+  - ❓2018-11-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.Databricks/workspaces
@@ -1116,32 +1116,32 @@
 
 - ❓Microsoft.DeploymentManager/artifactSources
 
-  - ❓2018-09-01-preview,
+  - ❓2018-09-01-preview
   - ❓2019-11-01-preview
 
 - ❓Microsoft.DeploymentManager/rollouts
 
-  - ❓2018-09-01-preview,
+  - ❓2018-09-01-preview
   - ❓2019-11-01-preview
 
 - ❓Microsoft.DeploymentManager/serviceTopologies
 
-  - ❓2018-09-01-preview,
+  - ❓2018-09-01-preview
   - ❓2019-11-01-preview
 
 - ❓Microsoft.DeploymentManager/serviceTopologies/services
 
-  - ❓2018-09-01-preview,
+  - ❓2018-09-01-preview
   - ❓2019-11-01-preview
 
 - ❓Microsoft.DeploymentManager/serviceTopologies/services/serviceUnits
 
-  - ❓2018-09-01-preview,
+  - ❓2018-09-01-preview
   - ❓2019-11-01-preview
 
 - ❓Microsoft.DeploymentManager/steps
 
-  - ❓2018-09-01-preview,
+  - ❓2018-09-01-preview
   - ❓2019-11-01-preview
 
 - ❓Microsoft.DevOps/pipelines
@@ -1154,73 +1154,73 @@
 
 - ❓Microsoft.DevTestLab/labs
 
-  - ❓2015-05-21-preview,
-  - ❓2016-05-15,
+  - ❓2015-05-21-preview
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/artifactsources
 
-  - ❓2015-05-21-preview,
-  - ❓2016-05-15,
+  - ❓2015-05-21-preview
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/costs
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/customimages
 
-  - ❓2015-05-21-preview,
-  - ❓2016-05-15,
+  - ❓2015-05-21-preview
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/formulas
 
-  - ❓2015-05-21-preview,
-  - ❓2016-05-15,
+  - ❓2015-05-21-preview
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/notificationchannels
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/policysets/policies
 
-  - ❓2015-05-21-preview,
-  - ❓2016-05-15,
+  - ❓2015-05-21-preview
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/schedules
 
-  - ❓2015-05-21-preview,
-  - ❓2016-05-15,
+  - ❓2015-05-21-preview
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/servicerunners
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/users
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/users/disks
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/users/environments
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/users/secrets
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/users/servicefabrics
@@ -1233,179 +1233,179 @@
 
 - ❓Microsoft.DevTestLab/labs/virtualmachines
 
-  - ❓2015-05-21-preview,
-  - ❓2016-05-15,
+  - ❓2015-05-21-preview
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/virtualmachines/schedules
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/labs/virtualnetworks
 
-  - ❓2015-05-21-preview,
-  - ❓2016-05-15,
+  - ❓2015-05-21-preview
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.DevTestLab/schedules
 
-  - ❓2016-05-15,
+  - ❓2016-05-15
   - ❓2018-09-15
 
 - ❓Microsoft.Devices/IotHubs
 
-  - ❓2016-02-03,
-  - ❓2017-01-19,
-  - ❓2017-07-01,
-  - ❓2018-01-22,
-  - ❓2018-04-01,
-  - ❓2018-12-01-preview,
-  - ❓2019-03-22,
-  - ❓2019-03-22-preview,
-  - ❓2019-07-01-preview,
+  - ❓2016-02-03
+  - ❓2017-01-19
+  - ❓2017-07-01
+  - ❓2018-01-22
+  - ❓2018-04-01
+  - ❓2018-12-01-preview
+  - ❓2019-03-22
+  - ❓2019-03-22-preview
+  - ❓2019-07-01-preview
   - ❓2019-11-04
 
 - ❓Microsoft.Devices/IotHubs/certificates
 
-  - ❓2017-07-01,
-  - ❓2018-01-22,
-  - ❓2018-04-01,
-  - ❓2018-12-01-preview,
-  - ❓2019-03-22,
-  - ❓2019-03-22-preview,
-  - ❓2019-07-01-preview,
+  - ❓2017-07-01
+  - ❓2018-01-22
+  - ❓2018-04-01
+  - ❓2018-12-01-preview
+  - ❓2019-03-22
+  - ❓2019-03-22-preview
+  - ❓2019-07-01-preview
   - ❓2019-11-04
 
 - ❓Microsoft.Devices/IotHubs/eventHubEndpoints/ConsumerGroups
 
-  - ❓2016-02-03,
-  - ❓2017-01-19,
-  - ❓2017-07-01,
-  - ❓2018-01-22,
-  - ❓2018-04-01,
-  - ❓2018-12-01-preview,
-  - ❓2019-03-22,
-  - ❓2019-03-22-preview,
-  - ❓2019-07-01-preview,
+  - ❓2016-02-03
+  - ❓2017-01-19
+  - ❓2017-07-01
+  - ❓2018-01-22
+  - ❓2018-04-01
+  - ❓2018-12-01-preview
+  - ❓2019-03-22
+  - ❓2019-03-22-preview
+  - ❓2019-07-01-preview
   - ❓2019-11-04
 
 - ❓Microsoft.Devices/provisioningServices
 
-  - ❓2017-08-21-preview,
-  - ❓2017-11-15,
+  - ❓2017-08-21-preview
+  - ❓2017-11-15
   - ❓2018-01-22
 
 - ❓Microsoft.Devices/provisioningServices/certificates
 
-  - ❓2017-08-21-preview,
-  - ❓2017-11-15,
+  - ❓2017-08-21-preview
+  - ❓2017-11-15
   - ❓2018-01-22
 
 - ❓Microsoft.DocumentDB/databaseAccounts
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
-  - ❓2016-03-31,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
+  - ❓2016-03-31
   - ❓2019-08-01
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/databases
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/databases/collections
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/databases/collections/settings
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/databases/containers
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/databases/containers/settings
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/databases/graphs
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/databases/graphs/settings
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/databases/settings
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/keyspaces
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/keyspaces/settings
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/keyspaces/tables
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/keyspaces/tables/settings
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/tables
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/apis/tables/settings
 
-  - ❓2015-04-08,
-  - ❓2015-11-06,
-  - ❓2016-03-19,
+  - ❓2015-04-08
+  - ❓2015-11-06
+  - ❓2016-03-19
   - ❓2016-03-31
 
 - ❓Microsoft.DocumentDB/databaseAccounts/cassandraKeyspaces
@@ -1518,12 +1518,12 @@
 
 - ❓Microsoft.EventGrid/eventSubscriptions
 
-  - ❓2018-01-01,
+  - ❓2018-01-01
   - ❓2019-06-01
 
 - ❓Microsoft.EventGrid/topics
 
-  - ❓2018-01-01,
+  - ❓2018-01-01
   - ❓2019-06-01
 
 - ❓Microsoft.EventHub/clusters
@@ -1532,15 +1532,15 @@
 
 - ❓Microsoft.EventHub/namespaces
 
-  - ❓2014-09-01,
-  - ❓2015-08-01,
-  - ❓2017-04-01,
+  - ❓2014-09-01
+  - ❓2015-08-01
+  - ❓2017-04-01
   - ❓2018-01-01-preview
 
 - ❓Microsoft.EventHub/namespaces/AuthorizationRules
 
-  - ❓2014-09-01,
-  - ❓2015-08-01,
+  - ❓2014-09-01
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.EventHub/namespaces/disasterRecoveryConfigs
@@ -1549,20 +1549,20 @@
 
 - ❓Microsoft.EventHub/namespaces/eventhubs
 
-  - ❓2014-09-01,
-  - ❓2015-08-01,
+  - ❓2014-09-01
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.EventHub/namespaces/eventhubs/authorizationRules
 
-  - ❓2014-09-01,
-  - ❓2015-08-01,
+  - ❓2014-09-01
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.EventHub/namespaces/eventhubs/consumergroups
 
-  - ❓2014-09-01,
-  - ❓2015-08-01,
+  - ❓2014-09-01
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.EventHub/namespaces/ipfilterrules
@@ -1571,7 +1571,7 @@
 
 - ❓Microsoft.EventHub/namespaces/networkRuleSets
 
-  - ❓2017-04-01,
+  - ❓2017-04-01
   - ❓2018-01-01-preview
 
 - ❓Microsoft.EventHub/namespaces/virtualnetworkrules
@@ -1584,17 +1584,17 @@
 
 - ❓Microsoft.HDInsight/clusters
 
-  - ❓2015-03-01-preview,
+  - ❓2015-03-01-preview
   - ❓2018-06-01-preview
 
 - ❓Microsoft.HDInsight/clusters/applications
 
-  - ❓2015-03-01-preview,
+  - ❓2015-03-01-preview
   - ❓2018-06-01-preview
 
 - ❓Microsoft.HDInsight/clusters/extensions
 
-  - ❓2015-03-01-preview,
+  - ❓2015-03-01-preview
   - ❓2018-06-01-preview
 
 - ❓Microsoft.HanaOnAzure/hanaInstances
@@ -1607,7 +1607,7 @@
 
 - ❓Microsoft.HealthcareApis/services
 
-  - ❓2018-08-20-preview,
+  - ❓2018-08-20-preview
   - ❓2019-09-16
 
 - ❓Microsoft.HybridData/dataManagers
@@ -1632,19 +1632,19 @@
 
 - ❓Microsoft.Insights/actionGroups
 
-  - ❓2017-03-01-preview,
-  - ❓2017-04-01,
-  - ❓2018-03-01,
+  - ❓2017-03-01-preview
+  - ❓2017-04-01
+  - ❓2018-03-01
   - ❓2019-03-01
 
 - ❓Microsoft.Insights/activityLogAlerts
 
-  - ❓2017-03-01-preview,
+  - ❓2017-03-01-preview
   - ❓2017-04-01
 
 - ❓Microsoft.Insights/alertrules
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2016-03-01
 
 - ❓Microsoft.Insights/autoscalesettings
@@ -1653,7 +1653,7 @@
 
 - ❓Microsoft.Insights/components
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2015-05-01
 
 - ❓Microsoft.Insights/components/pricingPlans
@@ -1670,7 +1670,7 @@
 
 - ❓Microsoft.Insights/webtests
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2015-05-01
 
 - ❓Microsoft.IoTCentral/IoTApps
@@ -1683,22 +1683,22 @@
 
 - ❓Microsoft.KeyVault/vaults
 
-  - ❓2014-12-19-preview,
-  - ❓2015-06-01,
+  - ❓2014-12-19-preview
+  - ❓2015-06-01
   - ❓2016-10-01
 
 - ❓Microsoft.KeyVault/vaults/secrets
 
-  - ❓2014-12-19-preview,
-  - ❓2015-06-01,
+  - ❓2014-12-19-preview
+  - ❓2015-06-01
   - ❓2016-10-01
 
 - ❓Microsoft.Kusto/clusters
 
-  - ❓2017-09-07-privatepreview,
-  - ❓2018-09-07-preview,
-  - ❓2019-01-21,
-  - ❓2019-05-15,
+  - ❓2017-09-07-privatepreview
+  - ❓2018-09-07-preview
+  - ❓2019-01-21
+  - ❓2019-05-15
   - ❓2019-09-07
 
 - ❓Microsoft.Kusto/clusters/AttachedDatabaseConfigurations
@@ -1707,16 +1707,16 @@
 
 - ❓Microsoft.Kusto/clusters/databases
 
-  - ❓2017-09-07-privatepreview,
-  - ❓2018-09-07-preview,
-  - ❓2019-01-21,
-  - ❓2019-05-15,
+  - ❓2017-09-07-privatepreview
+  - ❓2018-09-07-preview
+  - ❓2019-01-21
+  - ❓2019-05-15
   - ❓2019-09-07
 
 - ❓Microsoft.Kusto/clusters/databases/dataconnections
 
-  - ❓2019-01-21,
-  - ❓2019-05-15,
+  - ❓2019-01-21
+  - ❓2019-05-15
   - ❓2019-09-07
 
 - ❓Microsoft.LabServices/labaccounts
@@ -1777,9 +1777,9 @@
 
 - ❓Microsoft.Logic/workflows
 
-  - ❓2015-02-01-preview,
-  - ❓2016-06-01,
-  - ❓2016-10-01,
+  - ❓2015-02-01-preview
+  - ❓2016-06-01
+  - ❓2016-10-01
   - ❓2017-07-01
 
 - ❓Microsoft.MachineLearning/commitmentPlans
@@ -1796,7 +1796,7 @@
 
 - ❓Microsoft.MachineLearningCompute/operationalizationClusters
 
-  - ❓2017-06-01-preview,
+  - ❓2017-06-01-preview
   - ❓2017-08-01-preview
 
 - ❓Microsoft.MachineLearningExperimentation/accounts
@@ -1813,7 +1813,7 @@
 
 - ❓Microsoft.MachineLearningServices/workspaces
 
-  - ❓2018-03-01-preview,
+  - ❓2018-03-01-preview
   - ❓2018-11-19
 
 - ❓Microsoft.MachineLearningServices/workspaces/computes
@@ -1826,7 +1826,7 @@
 
 - ❓Microsoft.ManagedIdentity/userAssignedIdentities
 
-  - ❓2015-08-31-preview,
+  - ❓2015-08-31-preview
   - ❓2018-11-30
 
 - ❓Microsoft.ManagedNetwork/managedNetworks
@@ -1843,12 +1843,12 @@
 
 - ❓Microsoft.ManagedServices/registrationAssignments
 
-  - ❓2018-06-01-preview,
+  - ❓2018-06-01-preview
   - ❓2019-06-01
 
 - ❓Microsoft.ManagedServices/registrationDefinitions
 
-  - ❓2018-06-01-preview,
+  - ❓2018-06-01-preview
   - ❓2019-06-01
 
 - ❓Microsoft.Maps/accounts
@@ -1857,7 +1857,7 @@
 
 - ❓Microsoft.Media/mediaServices
 
-  - ❓2015-10-01,
+  - ❓2015-10-01
   - ❓2018-07-01
 
 - ❓Microsoft.Media/mediaServices/accountFilters
@@ -1918,59 +1918,59 @@
 
 - ❓Microsoft.NetApp/netAppAccounts
 
-  - ❓2017-08-15,
-  - ❓2019-05-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
+  - ❓2017-08-15
+  - ❓2019-05-01
+  - ❓2019-06-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.NetApp/netAppAccounts/capacityPools
 
-  - ❓2017-08-15,
-  - ❓2019-05-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
+  - ❓2017-08-15
+  - ❓2019-05-01
+  - ❓2019-06-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.NetApp/netAppAccounts/capacityPools/volumes
 
-  - ❓2017-08-15,
-  - ❓2019-05-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
+  - ❓2017-08-15
+  - ❓2019-05-01
+  - ❓2019-06-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.NetApp/netAppAccounts/capacityPools/volumes/snapshots
 
-  - ❓2017-08-15,
-  - ❓2019-05-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
+  - ❓2017-08-15
+  - ❓2019-05-01
+  - ❓2019-06-01
+  - ❓2019-07-01
   - ❓2019-08-01
 
 - ❓Microsoft.Network/ApplicationGatewayWebApplicationFirewallPolicies
 
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/ExpressRoutePorts
 
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/FrontDoorWebApplicationFirewallPolicies
@@ -1979,343 +1979,343 @@
 
 - ❓Microsoft.Network/applicationGateways
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/applicationSecurityGroups
 
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/azureFirewalls
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/bastionHosts
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/connections
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/ddosCustomPolicies
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/ddosProtectionPlans
 
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/dnsZones/CAA
 
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/A
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/AAAA
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/CNAME
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/MX
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/NS
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/PTR
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/SOA
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/SRV
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/dnszones/TXT
 
-  - ❓2015-05-04-preview,
-  - ❓2016-04-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
+  - ❓2015-05-04-preview
+  - ❓2016-04-01
+  - ❓2017-09-01
+  - ❓2017-10-01
   - ❓2018-05-01
 
 - ❓Microsoft.Network/expressRouteCircuits
 
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/expressRouteCircuits/authorizations
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/expressRouteCircuits/peerings
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/expressRouteCircuits/peerings/connections
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/expressRouteCrossConnections
 
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/expressRouteCrossConnections/peerings
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/expressRouteGateways
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/expressRouteGateways/expressRouteConnections
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/firewallPolicies
 
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/firewallPolicies/ruleGroups
 
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/frontDoors
@@ -2324,235 +2324,235 @@
 
 - ❓Microsoft.Network/ipGroups
 
-  - ❓2019-09-01,
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/loadBalancers
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2016-06-01,
-  - ❓2016-07-01,
-  - ❓2016-08-01,
-  - ❓2016-09-01,
-  - ❓2016-10-01,
-  - ❓2016-11-01,
-  - ❓2016-12-01,
-  - ❓2017-03-01,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2016-06-01
+  - ❓2016-07-01
+  - ❓2016-08-01
+  - ❓2016-09-01
+  - ❓2016-10-01
+  - ❓2016-11-01
+  - ❓2016-12-01
+  - ❓2017-03-01
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/loadBalancers/inboundNatRules
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/localNetworkGateways
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/natGateways
 
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/networkInterfaces
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2016-06-01,
-  - ❓2016-07-01,
-  - ❓2016-08-01,
-  - ❓2016-09-01,
-  - ❓2016-10-01,
-  - ❓2016-11-01,
-  - ❓2016-12-01,
-  - ❓2017-03-01,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2016-06-01
+  - ❓2016-07-01
+  - ❓2016-08-01
+  - ❓2016-09-01
+  - ❓2016-10-01
+  - ❓2016-11-01
+  - ❓2016-12-01
+  - ❓2017-03-01
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/networkInterfaces/tapConfigurations
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/networkProfiles
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/networkSecurityGroups
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2016-06-01,
-  - ❓2016-07-01,
-  - ❓2016-08-01,
-  - ❓2016-09-01,
-  - ❓2016-10-01,
-  - ❓2016-11-01,
-  - ❓2016-12-01,
-  - ❓2017-03-01,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2016-06-01
+  - ❓2016-07-01
+  - ❓2016-08-01
+  - ❓2016-09-01
+  - ❓2016-10-01
+  - ❓2016-11-01
+  - ❓2016-12-01
+  - ❓2017-03-01
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/networkSecurityGroups/securityRules
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/networkWatchers
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/networkWatchers/connectionMonitors
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
   - ❓2019-06-01
 
 - ❓Microsoft.Network/networkWatchers/packetCaptures
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/p2svpnGateways
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/privateDnsZones
@@ -2597,408 +2597,408 @@
 
 - ❓Microsoft.Network/privateEndpoints
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/privateLinkServices
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/privateLinkServices/privateEndpointConnections
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/publicIPAddresses
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2016-06-01,
-  - ❓2016-07-01,
-  - ❓2016-08-01,
-  - ❓2016-09-01,
-  - ❓2016-10-01,
-  - ❓2016-11-01,
-  - ❓2016-12-01,
-  - ❓2017-03-01,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2016-06-01
+  - ❓2016-07-01
+  - ❓2016-08-01
+  - ❓2016-09-01
+  - ❓2016-10-01
+  - ❓2016-11-01
+  - ❓2016-12-01
+  - ❓2017-03-01
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/publicIPPrefixes
 
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/routeFilters
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/routeFilters/routeFilterRules
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/routeTables
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2016-06-01,
-  - ❓2016-07-01,
-  - ❓2016-08-01,
-  - ❓2016-09-01,
-  - ❓2016-10-01,
-  - ❓2016-11-01,
-  - ❓2016-12-01,
-  - ❓2017-03-01,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2016-06-01
+  - ❓2016-07-01
+  - ❓2016-08-01
+  - ❓2016-09-01
+  - ❓2016-10-01
+  - ❓2016-11-01
+  - ❓2016-12-01
+  - ❓2017-03-01
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/routeTables/routes
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/serviceEndpointPolicies
 
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/serviceEndpointPolicies/serviceEndpointPolicyDefinitions
 
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/trafficManagerProfiles
 
-  - ❓2015-11-01,
-  - ❓2017-03-01,
-  - ❓2017-05-01,
+  - ❓2015-11-01
+  - ❓2017-03-01
+  - ❓2017-05-01
   - ❓2018-04-01
 
 - ❓Microsoft.Network/virtualHubs
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualHubs/routeTables
 
-  - ❓2019-09-01,
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualNetworkGateways
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualNetworkTaps
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualNetworks
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2016-06-01,
-  - ❓2016-07-01,
-  - ❓2016-08-01,
-  - ❓2016-09-01,
-  - ❓2016-10-01,
-  - ❓2016-11-01,
-  - ❓2016-12-01,
-  - ❓2017-03-01,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2016-06-01
+  - ❓2016-07-01
+  - ❓2016-08-01
+  - ❓2016-09-01
+  - ❓2016-10-01
+  - ❓2016-11-01
+  - ❓2016-12-01
+  - ❓2017-03-01
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualNetworks/subnets
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-03-30,
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-03-30
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualNetworks/virtualNetworkPeerings
 
-  - ❓2017-06-01,
-  - ❓2017-08-01,
-  - ❓2017-09-01,
-  - ❓2017-10-01,
-  - ❓2017-11-01,
-  - ❓2018-01-01,
-  - ❓2018-02-01,
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2018-08-01,
-  - ❓2018-10-01,
-  - ❓2018-11-01,
-  - ❓2018-12-01,
-  - ❓2019-02-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2017-06-01
+  - ❓2017-08-01
+  - ❓2017-09-01
+  - ❓2017-10-01
+  - ❓2017-11-01
+  - ❓2018-01-01
+  - ❓2018-02-01
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2018-08-01
+  - ❓2018-10-01
+  - ❓2018-11-01
+  - ❓2018-12-01
+  - ❓2019-02-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualRouters
 
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualRouters/peerings
 
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualWans
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/virtualWans/p2sVpnServerConfigurations
 
-  - ❓2019-04-01,
-  - ❓2019-06-01,
+  - ❓2019-04-01
+  - ❓2019-06-01
   - ❓2019-07-01
 
 - ❓Microsoft.Network/vpnGateways
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/vpnGateways/vpnConnections
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/vpnServerConfigurations
 
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.Network/vpnSites
 
-  - ❓2018-04-01,
-  - ❓2018-06-01,
-  - ❓2018-07-01,
-  - ❓2019-04-01,
-  - ❓2019-06-01,
-  - ❓2019-07-01,
-  - ❓2019-08-01,
-  - ❓2019-09-01,
+  - ❓2018-04-01
+  - ❓2018-06-01
+  - ❓2018-07-01
+  - ❓2019-04-01
+  - ❓2019-06-01
+  - ❓2019-07-01
+  - ❓2019-08-01
+  - ❓2019-09-01
   - ❓2019-11-01
 
 - ❓Microsoft.NotificationHubs/namespaces
 
-  - ❓2015-04-01,
+  - ❓2015-04-01
   - ❓2017-04-01
 
 - ❓Microsoft.NotificationHubs/namespaces/AuthorizationRules
 
-  - ❓2015-04-01,
+  - ❓2015-04-01
   - ❓2017-04-01
 
 - ❓Microsoft.NotificationHubs/namespaces/NotificationHubs/authorizationRules
 
-  - ❓2015-04-01,
+  - ❓2015-04-01
   - ❓2017-04-01
 
 - ❓Microsoft.NotificationHubs/namespaces/notificationHubs
 
-  - ❓2015-04-01,
+  - ❓2015-04-01
   - ❓2017-04-01
 
 - ❓Microsoft.OperationalInsights/clusters
@@ -3035,23 +3035,23 @@
 
 - ❓Microsoft.Peering/peeringServices
 
-  - ❓2019-08-01-preview,
+  - ❓2019-08-01-preview
   - ❓2019-09-01-preview
 
 - ❓Microsoft.Peering/peeringServices/prefixes
 
-  - ❓2019-08-01-preview,
+  - ❓2019-08-01-preview
   - ❓2019-09-01-preview
 
 - ❓Microsoft.Peering/peerings
 
-  - ❓2019-08-01-preview,
+  - ❓2019-08-01-preview
   - ❓2019-09-01-preview
 
 - ❓Microsoft.Portal/dashboards
 
-  - ❓2015-08-01-preview,
-  - ❓2018-10-01-preview,
+  - ❓2015-08-01-preview
+  - ❓2018-10-01-preview
   - ❓2019-01-01-preview
 
 - ❓Microsoft.PowerBI/workspaceCollections
@@ -3064,15 +3064,15 @@
 
 - ❓Microsoft.RecoveryServices/vaults
 
-  - ❓2015-03-15,
-  - ❓2015-06-10,
-  - ❓2015-08-10,
-  - ❓2015-08-15,
-  - ❓2015-11-10,
-  - ❓2015-12-15,
-  - ❓2016-05-01,
-  - ❓2016-06-01,
-  - ❓2017-07-01,
+  - ❓2015-03-15
+  - ❓2015-06-10
+  - ❓2015-08-10
+  - ❓2015-08-15
+  - ❓2015-11-10
+  - ❓2015-12-15
+  - ❓2016-05-01
+  - ❓2016-06-01
+  - ❓2017-07-01
   - ❓2018-01-10
 
 - ❓Microsoft.RecoveryServices/vaults/backupFabrics/backupProtectionIntent
@@ -3153,39 +3153,39 @@
 
 - ❓Microsoft.Relay/namespaces
 
-  - ❓2016-07-01,
+  - ❓2016-07-01
   - ❓2017-04-01
 
 - ❓Microsoft.Relay/namespaces/AuthorizationRules
 
-  - ❓2016-07-01,
+  - ❓2016-07-01
   - ❓2017-04-01
 
 - ❓Microsoft.Relay/namespaces/HybridConnections
 
-  - ❓2016-07-01,
+  - ❓2016-07-01
   - ❓2017-04-01
 
 - ❓Microsoft.Relay/namespaces/HybridConnections/authorizationRules
 
-  - ❓2016-07-01,
+  - ❓2016-07-01
   - ❓2017-04-01
 
 - ❓Microsoft.Relay/namespaces/WcfRelays
 
-  - ❓2016-07-01,
+  - ❓2016-07-01
   - ❓2017-04-01
 
 - ❓Microsoft.Relay/namespaces/WcfRelays/authorizationRules
 
-  - ❓2016-07-01,
+  - ❓2016-07-01
   - ❓2017-04-01
 
 - ❓Microsoft.Resources/deployments
 
-  - ❓2015-01-01,
-  - ❓2016-02-01,
-  - ❓2016-09-01,
+  - ❓2015-01-01
+  - ❓2016-02-01
+  - ❓2016-09-01
   - ❓2017-05-10
 
 - ❓Microsoft.Resources/links
@@ -3194,7 +3194,7 @@
 
 - ❓Microsoft.Scheduler/jobCollections
 
-  - ❓2014-08-01-preview,
+  - ❓2014-08-01-preview
   - ❓2016-03-01
 
 - ❓Microsoft.Scheduler/jobCollections/jobs
@@ -3207,17 +3207,17 @@
 
 - ❓Microsoft.Security/advancedThreatProtectionSettings
 
-  - ❓2017-08-01-preview,
+  - ❓2017-08-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.Security/autoProvisioningSettings
 
-  - ❓2017-08-01-preview,
+  - ❓2017-08-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.Security/informationProtectionPolicies
 
-  - ❓2017-08-01-preview,
+  - ❓2017-08-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.Security/locations/jitNetworkAccessPolicies
@@ -3226,28 +3226,28 @@
 
 - ❓Microsoft.Security/pricings
 
-  - ❓2017-08-01-preview,
+  - ❓2017-08-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.Security/securityContacts
 
-  - ❓2017-08-01-preview,
+  - ❓2017-08-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.Security/workspaceSettings
 
-  - ❓2017-08-01-preview,
+  - ❓2017-08-01-preview
   - ❓2018-06-01
 
 - ❓Microsoft.ServiceBus/namespaces
 
-  - ❓2015-08-01,
-  - ❓2017-04-01,
+  - ❓2015-08-01
+  - ❓2017-04-01
   - ❓2018-01-01-preview
 
 - ❓Microsoft.ServiceBus/namespaces/AuthorizationRules
 
-  - ❓2015-08-01,
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.ServiceBus/namespaces/disasterRecoveryConfigs
@@ -3264,32 +3264,32 @@
 
 - ❓Microsoft.ServiceBus/namespaces/networkRuleSets
 
-  - ❓2017-04-01,
+  - ❓2017-04-01
   - ❓2018-01-01-preview
 
 - ❓Microsoft.ServiceBus/namespaces/queues
 
-  - ❓2015-08-01,
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.ServiceBus/namespaces/queues/authorizationRules
 
-  - ❓2015-08-01,
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.ServiceBus/namespaces/topics
 
-  - ❓2015-08-01,
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.ServiceBus/namespaces/topics/authorizationRules
 
-  - ❓2015-08-01,
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.ServiceBus/namespaces/topics/subscriptions
 
-  - ❓2015-08-01,
+  - ❓2015-08-01
   - ❓2017-04-01
 
 - ❓Microsoft.ServiceBus/namespaces/topics/subscriptions/rules
@@ -3302,44 +3302,44 @@
 
 - ❓Microsoft.ServiceFabric/clusters
 
-  - ❓2016-09-01,
-  - ❓2017-07-01-preview,
-  - ❓2018-02-01,
-  - ❓2019-03-01,
-  - ❓2019-03-01-preview,
+  - ❓2016-09-01
+  - ❓2017-07-01-preview
+  - ❓2018-02-01
+  - ❓2019-03-01
+  - ❓2019-03-01-preview
   - ❓2019-06-01-preview
 
 - ❓Microsoft.ServiceFabric/clusters/applicationTypes
 
-  - ❓2017-07-01-preview,
-  - ❓2019-03-01,
-  - ❓2019-03-01-preview,
+  - ❓2017-07-01-preview
+  - ❓2019-03-01
+  - ❓2019-03-01-preview
   - ❓2019-06-01-preview
 
 - ❓Microsoft.ServiceFabric/clusters/applicationTypes/versions
 
-  - ❓2017-07-01-preview,
-  - ❓2019-03-01,
-  - ❓2019-03-01-preview,
+  - ❓2017-07-01-preview
+  - ❓2019-03-01
+  - ❓2019-03-01-preview
   - ❓2019-06-01-preview
 
 - ❓Microsoft.ServiceFabric/clusters/applications
 
-  - ❓2017-07-01-preview,
-  - ❓2019-03-01,
-  - ❓2019-03-01-preview,
+  - ❓2017-07-01-preview
+  - ❓2019-03-01
+  - ❓2019-03-01-preview
   - ❓2019-06-01-preview
 
 - ❓Microsoft.ServiceFabric/clusters/applications/services
 
-  - ❓2017-07-01-preview,
-  - ❓2019-03-01,
-  - ❓2019-03-01-preview,
+  - ❓2017-07-01-preview
+  - ❓2019-03-01
+  - ❓2019-03-01-preview
   - ❓2019-06-01-preview
 
 - ❓Microsoft.ServiceFabricMesh/applications
 
-  - ❓2018-07-01-preview,
+  - ❓2018-07-01-preview
   - ❓2018-09-01-preview
 
 - ❓Microsoft.ServiceFabricMesh/gateways
@@ -3348,7 +3348,7 @@
 
 - ❓Microsoft.ServiceFabricMesh/networks
 
-  - ❓2018-07-01-preview,
+  - ❓2018-07-01-preview
   - ❓2018-09-01-preview
 
 - ❓Microsoft.ServiceFabricMesh/secrets
@@ -3361,7 +3361,7 @@
 
 - ❓Microsoft.ServiceFabricMesh/volumes
 
-  - ❓2018-07-01-preview,
+  - ❓2018-07-01-preview
   - ❓2018-09-01-preview
 
 - ❓Microsoft.SignalRService/SignalR
@@ -3386,7 +3386,7 @@
 
 - ❓Microsoft.Sql/managedInstances
 
-  - ❓2015-05-01-preview,
+  - ❓2015-05-01-preview
   - ❓2018-06-01-preview
 
 - ❓Microsoft.Sql/managedInstances/administrators
@@ -3395,8 +3395,8 @@
 
 - ❓Microsoft.Sql/managedInstances/databases
 
-  - ❓2017-03-01-preview,
-  - ❓2018-06-01-preview,
+  - ❓2017-03-01-preview
+  - ❓2018-06-01-preview
   - ❓2019-06-01-preview
 
 - ❓Microsoft.Sql/managedInstances/databases/backupShortTermRetentionPolicies
@@ -3441,12 +3441,12 @@
 
 - ❓Microsoft.Sql/servers
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2015-05-01-preview
 
 - ❓Microsoft.Sql/servers/administrators
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2018-06-01-preview
 
 - ❓Microsoft.Sql/servers/advisors
@@ -3475,9 +3475,9 @@
 
 - ❓Microsoft.Sql/servers/databases
 
-  - ❓2014-04-01,
-  - ❓2017-03-01-preview,
-  - ❓2017-10-01-preview,
+  - ❓2014-04-01
+  - ❓2017-03-01-preview
+  - ❓2017-10-01-preview
   - ❓2019-06-01-preview
 
 - ❓Microsoft.Sql/servers/databases/advisors
@@ -3490,12 +3490,12 @@
 
 - ❓Microsoft.Sql/servers/databases/auditingSettings
 
-  - ❓2015-05-01-preview,
+  - ❓2015-05-01-preview
   - ❓2017-03-01-preview
 
 - ❓Microsoft.Sql/servers/databases/backupLongTermRetentionPolicies
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2017-03-01-preview
 
 - ❓Microsoft.Sql/servers/databases/backupShortTermRetentionPolicies
@@ -3532,7 +3532,7 @@
 
 - ❓Microsoft.Sql/servers/databases/securityAlertPolicies
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2018-06-01-preview
 
 - ❓Microsoft.Sql/servers/databases/syncGroups
@@ -3573,7 +3573,7 @@
 
 - ❓Microsoft.Sql/servers/elasticPools
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2017-10-01-preview
 
 - ❓Microsoft.Sql/servers/encryptionProtector
@@ -3590,7 +3590,7 @@
 
 - ❓Microsoft.Sql/servers/firewallRules
 
-  - ❓2014-04-01,
+  - ❓2014-04-01
   - ❓2015-05-01-preview
 
 - ❓Microsoft.Sql/servers/jobAgents
@@ -3655,12 +3655,12 @@
 
 - ❓Microsoft.StorSimple/managers
 
-  - ❓2016-10-01,
+  - ❓2016-10-01
   - ❓2017-06-01
 
 - ❓Microsoft.StorSimple/managers/accessControlRecords
 
-  - ❓2016-10-01,
+  - ❓2016-10-01
   - ❓2017-06-01
 
 - ❓Microsoft.StorSimple/managers/bandwidthSettings
@@ -3721,7 +3721,7 @@
 
 - ❓Microsoft.StorSimple/managers/storageAccountCredentials
 
-  - ❓2016-10-01,
+  - ❓2016-10-01
   - ❓2017-06-01
 
 - ❓Microsoft.StorSimple/managers/storageDomains
@@ -3730,103 +3730,103 @@
 
 - ❓Microsoft.Storage/storageAccounts
 
-  - ❓2015-05-01-preview,
-  - ❓2015-06-15,
-  - ❓2016-01-01,
-  - ❓2017-06-01,
-  - ❓2017-10-01,
-  - ❓2018-02-01,
-  - ❓2018-03-01-preview,
-  - ❓2018-07-01,
-  - ❓2018-11-01,
+  - ❓2015-05-01-preview
+  - ❓2015-06-15
+  - ❓2016-01-01
+  - ❓2017-06-01
+  - ❓2017-10-01
+  - ❓2018-02-01
+  - ❓2018-03-01-preview
+  - ❓2018-07-01
+  - ❓2018-11-01
   - ❓2019-04-01
 
 - ❓Microsoft.Storage/storageAccounts/blobServices
 
-  - ❓2018-07-01,
-  - ❓2018-11-01,
+  - ❓2018-07-01
+  - ❓2018-11-01
   - ❓2019-04-01
 
 - ❓Microsoft.Storage/storageAccounts/blobServices/containers
 
-  - ❓2018-02-01,
-  - ❓2018-03-01-preview,
-  - ❓2018-07-01,
-  - ❓2018-11-01,
+  - ❓2018-02-01
+  - ❓2018-03-01-preview
+  - ❓2018-07-01
+  - ❓2018-11-01
   - ❓2019-04-01
 
 - ❓Microsoft.Storage/storageAccounts/blobServices/containers/immutabilityPolicies
 
-  - ❓2018-02-01,
-  - ❓2018-03-01-preview,
-  - ❓2018-07-01,
-  - ❓2018-11-01,
+  - ❓2018-02-01
+  - ❓2018-03-01-preview
+  - ❓2018-07-01
+  - ❓2018-11-01
   - ❓2019-04-01
 
 - ❓Microsoft.Storage/storageAccounts/managementPolicies
 
-  - ❓2018-03-01-preview,
-  - ❓2018-11-01,
+  - ❓2018-03-01-preview
+  - ❓2018-11-01
   - ❓2019-04-01
 
 - ❓Microsoft.StorageCache/caches
 
-  - ❓2019-08-01-preview,
+  - ❓2019-08-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.StorageCache/caches/storageTargets
 
-  - ❓2019-08-01-preview,
+  - ❓2019-08-01-preview
   - ❓2019-11-01
 
 - ❓Microsoft.StorageSync/storageSyncServices
 
-  - ❓2017-06-05-preview,
-  - ❓2018-04-02,
-  - ❓2018-07-01,
-  - ❓2018-10-01,
-  - ❓2019-02-01,
-  - ❓2019-03-01,
+  - ❓2017-06-05-preview
+  - ❓2018-04-02
+  - ❓2018-07-01
+  - ❓2018-10-01
+  - ❓2019-02-01
+  - ❓2019-03-01
   - ❓2019-06-01
 
 - ❓Microsoft.StorageSync/storageSyncServices/registeredServers
 
-  - ❓2017-06-05-preview,
-  - ❓2018-04-02,
-  - ❓2018-07-01,
-  - ❓2018-10-01,
-  - ❓2019-02-01,
-  - ❓2019-03-01,
+  - ❓2017-06-05-preview
+  - ❓2018-04-02
+  - ❓2018-07-01
+  - ❓2018-10-01
+  - ❓2019-02-01
+  - ❓2019-03-01
   - ❓2019-06-01
 
 - ❓Microsoft.StorageSync/storageSyncServices/syncGroups
 
-  - ❓2017-06-05-preview,
-  - ❓2018-04-02,
-  - ❓2018-07-01,
-  - ❓2018-10-01,
-  - ❓2019-02-01,
-  - ❓2019-03-01,
+  - ❓2017-06-05-preview
+  - ❓2018-04-02
+  - ❓2018-07-01
+  - ❓2018-10-01
+  - ❓2019-02-01
+  - ❓2019-03-01
   - ❓2019-06-01
 
 - ❓Microsoft.StorageSync/storageSyncServices/syncGroups/cloudEndpoints
 
-  - ❓2017-06-05-preview,
-  - ❓2018-04-02,
-  - ❓2018-07-01,
-  - ❓2018-10-01,
-  - ❓2019-02-01,
-  - ❓2019-03-01,
+  - ❓2017-06-05-preview
+  - ❓2018-04-02
+  - ❓2018-07-01
+  - ❓2018-10-01
+  - ❓2019-02-01
+  - ❓2019-03-01
   - ❓2019-06-01
 
 - ❓Microsoft.StorageSync/storageSyncServices/syncGroups/serverEndpoints
 
-  - ❓2017-06-05-preview,
-  - ❓2018-04-02,
-  - ❓2018-07-01,
-  - ❓2018-10-01,
-  - ❓2019-02-01,
-  - ❓2019-03-01,
+  - ❓2017-06-05-preview
+  - ❓2018-04-02
+  - ❓2018-07-01
+  - ❓2018-10-01
+  - ❓2019-02-01
+  - ❓2019-03-01
   - ❓2019-06-01
 
 - ❓Microsoft.StreamAnalytics/streamingjobs
@@ -3851,26 +3851,26 @@
 
 - ❓Microsoft.TimeSeriesInsights/environments
 
-  - ❓2017-02-28-preview,
-  - ❓2017-11-15,
+  - ❓2017-02-28-preview
+  - ❓2017-11-15
   - ❓2018-08-15-preview
 
 - ❓Microsoft.TimeSeriesInsights/environments/accessPolicies
 
-  - ❓2017-02-28-preview,
-  - ❓2017-11-15,
+  - ❓2017-02-28-preview
+  - ❓2017-11-15
   - ❓2018-08-15-preview
 
 - ❓Microsoft.TimeSeriesInsights/environments/eventSources
 
-  - ❓2017-02-28-preview,
-  - ❓2017-11-15,
+  - ❓2017-02-28-preview
+  - ❓2017-11-15
   - ❓2018-08-15-preview
 
 - ❓Microsoft.TimeSeriesInsights/environments/referenceDataSets
 
-  - ❓2017-02-28-preview,
-  - ❓2017-11-15,
+  - ❓2017-02-28-preview
+  - ❓2017-11-15
   - ❓2018-08-15-preview
 
 - ❓Microsoft.VMwareCloudSimple/dedicatedCloudNodes
@@ -3887,16 +3887,16 @@
 
 - ❓Microsoft.VirtualMachineImages/imageTemplates
 
-  - ❓2018-02-01-preview,
-  - ❓2019-02-01-preview,
+  - ❓2018-02-01-preview
+  - ❓2019-02-01-preview
   - ❓2019-05-01-preview
 
 - ❓Microsoft.Web/certificates
 
-  - ❓2014-06-01,
-  - ❓2015-08-01,
-  - ❓2016-03-01,
-  - ❓2018-02-01,
+  - ❓2014-06-01
+  - ❓2015-08-01
+  - ❓2016-03-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/connectionGateways
@@ -3917,70 +3917,70 @@
 
 - ❓Microsoft.Web/hostingEnvironments
 
-  - ❓2016-09-01,
+  - ❓2016-09-01
   - ❓2018-02-01
 
 - ❓Microsoft.Web/hostingEnvironments/multiRolePools
 
-  - ❓2016-09-01,
+  - ❓2016-09-01
   - ❓2018-02-01
 
 - ❓Microsoft.Web/hostingEnvironments/workerPools
 
-  - ❓2016-09-01,
+  - ❓2016-09-01
   - ❓2018-02-01
 
 - ❓Microsoft.Web/serverfarms
 
-  - ❓2014-06-01,
-  - ❓2015-08-01,
-  - ❓2016-09-01,
+  - ❓2014-06-01
+  - ❓2015-08-01
+  - ❓2016-09-01
   - ❓2018-02-01
 
 - ❓Microsoft.Web/serverfarms/virtualNetworkConnections/gateways
 
-  - ❓2016-09-01,
+  - ❓2016-09-01
   - ❓2018-02-01
 
 - ❓Microsoft.Web/serverfarms/virtualNetworkConnections/routes
 
-  - ❓2016-09-01,
+  - ❓2016-09-01
   - ❓2018-02-01
 
 - ❓Microsoft.Web/sites
 
-  - ❓2014-06-01,
-  - ❓2015-08-01,
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2014-06-01
+  - ❓2015-08-01
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/config
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/deployments
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/domainOwnershipIdentifiers
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/extensions
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/functions
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/functions/keys
@@ -3989,20 +3989,20 @@
 
 - ❓Microsoft.Web/sites/hostNameBindings
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/hybridConnectionNamespaces/relays
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/hybridconnection
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/instances/deployments
@@ -4011,73 +4011,73 @@
 
 - ❓Microsoft.Web/sites/instances/extensions
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/migrate
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/networkConfig
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/premieraddons
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/privateAccess
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/publiccertificates
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/siteextensions
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/config
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/deployments
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/domainOwnershipIdentifiers
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/extensions
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/functions
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/functions/keys
@@ -4086,20 +4086,20 @@
 
 - ❓Microsoft.Web/sites/slots/hostNameBindings
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/hybridConnectionNamespaces/relays
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/hybridconnection
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/instances/deployments
@@ -4108,74 +4108,74 @@
 
 - ❓Microsoft.Web/sites/slots/instances/extensions
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/networkConfig
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/premieraddons
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/privateAccess
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/publiccertificates
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/siteextensions
 
-  - ❓2018-02-01,
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/sourcecontrols
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/virtualNetworkConnections
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/slots/virtualNetworkConnections/gateways
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/sourcecontrols
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/virtualNetworkConnections
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.Web/sites/virtualNetworkConnections/gateways
 
-  - ❓2016-08-01,
-  - ❓2018-02-01,
+  - ❓2016-08-01
+  - ❓2018-02-01
   - ❓2018-11-01
 
 - ❓Microsoft.WindowsIoT/deviceServices
-  - ❓2018-02-16-preview,
+  - ❓2018-02-16-preview
   - ❓2019-06-01
 
 - ❓Sendgrid.Email/accounts
@@ -4184,11 +4184,10 @@
 
 - ❓microsoft.alertsManagement/smartDetectorAlertRules
 
-  - ❓2019-03-01,
+  - ❓2019-03-01
   - ❓2019-06-01
 
 - ❓microsoft.visualstudio/account
 
   - ❓2014-02-26
-
 

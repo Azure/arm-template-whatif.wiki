@@ -1,1 +1,1 @@
-* [Noise suppression progress](https://github.com/Azure/arm-template-whatif/wiki/Noise-Suppression-Progress)
+* [Noise Suppression Progress](https://github.com/Azure/arm-template-whatif/wiki/Noise-Suppression-Progress)
